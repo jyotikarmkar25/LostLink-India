@@ -1,0 +1,16 @@
+body{
+    background-color: #200252;
+    color: white;
+}
+
+p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
